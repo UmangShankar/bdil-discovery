@@ -1,8 +1,8 @@
-# Bad Day In Leonida: discovery digest, Fri 18 Dec 2026 12:34 UTC
+# Bad Day In Leonida: discovery digest, Fri 18 Dec 2026 21:54 UTC
 
-**Backlog: HEALTHY** | 41 ready (4 tier A) = 13.7 days of cover (target 9) | 6 new this run
+**Backlog: HEALTHY** | 42 ready (4 tier A) = 14.0 days of cover (target 9) | 1 new this run
 
-Sources this run: youtube 47, twitch 99, reddit 0
+Sources this run: youtube 38, twitch 98, reddit 0
 
 | # | Status | Tier | Score | Source | Title | Creator | Views/h | Flags |
 |---|---|---|---|---|---|---|---|---|
@@ -11,16 +11,16 @@ Sources this run: youtube 47, twitch 99, reddit 0
 | 3 | ready | A | 69 | youtube | [GTA 6 WTF & FUNNY MOMENTS EP.2](https://www.youtube.com/watch?v=V1l2slQ2bXU) | GTA World 88 | 5842 |  |
 | 4 | ready | A | 67 | youtube | [Can I Rob 8 Banks Without a SINGLE Police Chase in GTA 6?](https://www.youtube.com/watch?v=gqMq_LHEzSs) | KR Rogue | 144 |  |
 | 5 | ready | A | 66 | youtube | [GTA 6 - BEAT (GLITCH) EVERY DRONE RACE: TOP FUN TROPHY EASY METHOD USI](https://www.youtube.com/watch?v=zD8LxOtS4Wk) | Po0seLad | 2352 |  |
-| 6 | ready | B | 60 | youtube | [​GTA 6 First Person Police Chase ft. Mandy & Jason #gta6](https://www.youtube.com/watch?v=TGE0q8Ncywc) | Sean | 257 |  |
-| 7 | ready | B | 56 | youtube | [GTA 6 - Frontier Adventure Golf Park Massacre + Police Chase Escape](https://www.youtube.com/watch?v=2Zw1XaaqfLA) | Chaos with Mike | 248 |  |
-| 8 | ready | B | 55 | youtube | [GTA 6 FAILS - #19 (GTA 6 Funny Moments)](https://www.youtube.com/watch?v=ArNhGDYJX_I) | Red Arcade | 9179 |  |
-| 9 | ready | B | 55 | youtube | [GTA 6 PLAY AS ANY CHARACTER & NPC! (Niko, Kodak Black, Sexyy Red & MOR](https://www.youtube.com/watch?v=7hoIpMGz_vs) | Eli2Fly | 2667 |  |
-| 10 | ready | B | 55 | twitch | [Order Some Cheese! Late-Night Sedan Push Chaos](https://www.twitch.tv/juicy_tao/clip/ThankfulGoldenDunlinBCouch-KeUz9Bd0pZNifqUS) | Juicy_Tao | 29 |  |
-| 11 | ready | B | 54 | youtube | [USING THE INFINITE MONEY GLITCH / GTA 6 - Part 16](https://www.youtube.com/watch?v=p_LNq04EBLA) | BeastBoyShub | 8190 |  |
-| 12 | ready | B | 54 | youtube | [GTA 6 – I Stranded an NPC on a Deserted Island (Here’s What Happened)](https://www.youtube.com/watch?v=jbWUQf0CIMM) | SnowTax | 2040 |  |
-| 13 | ready | B | 54 | youtube | [*NEW UNSEEN* GTA 6 FAST MONEY GLITCH - NEW Simple Glitch! (Insane)](https://www.youtube.com/watch?v=QOkmSY2-AnA) | Musty Sky | 905 |  |
-| 14 | ready | B | 54 | youtube | [GTA 6 - Joker Robs the Vice City Bank + Police Chase Fail Escape](https://www.youtube.com/watch?v=_960eQ_33u4) | Chaos with Mike | 72 |  |
-| 15 | ready | B | 53 | youtube | [Why Does This Keep Happening To Me?! - GTA 6 Funny Moments and Fails](https://www.youtube.com/watch?v=rjZGwY61dsU) | KYRSP33DY | 845 |  |
+| 6 | ready | B | 59 | youtube | [​GTA 6 First Person Police Chase ft. Mandy & Jason #gta6](https://www.youtube.com/watch?v=TGE0q8Ncywc) | Sean | 224 |  |
+| 7 | ready | B | 55 | youtube | [GTA 6 PLAY AS ANY CHARACTER & NPC! (Niko, Kodak Black, Sexyy Red & MOR](https://www.youtube.com/watch?v=7hoIpMGz_vs) | Eli2Fly | 2667 |  |
+| 8 | ready | B | 54 | youtube | [GTA 6 – I Stranded an NPC on a Deserted Island (Here’s What Happened)](https://www.youtube.com/watch?v=jbWUQf0CIMM) | SnowTax | 2040 |  |
+| 9 | ready | B | 54 | youtube | [*NEW UNSEEN* GTA 6 FAST MONEY GLITCH - NEW Simple Glitch! (Insane)](https://www.youtube.com/watch?v=QOkmSY2-AnA) | Musty Sky | 905 |  |
+| 10 | ready | B | 53 | youtube | [GTA 6 FAILS - #19 (GTA 6 Funny Moments)](https://www.youtube.com/watch?v=ArNhGDYJX_I) | Red Arcade | 8622 |  |
+| 11 | ready | B | 53 | youtube | [Why Does This Keep Happening To Me?! - GTA 6 Funny Moments and Fails](https://www.youtube.com/watch?v=rjZGwY61dsU) | KYRSP33DY | 845 |  |
+| 12 | ready | B | 53 | youtube | [GTA 6 WTF & Funny Moments! #18](https://www.youtube.com/watch?v=Cd6LiqMkumU) | Top Gaming Plays | 5542 |  |
+| 13 | ready | B | 53 | youtube | [GTA 6 - Shoreline Market Massacre + Police Chase Escape](https://www.youtube.com/watch?v=LRBr8sh5FBw) | Chaos with Mike | 185 |  |
+| 14 | ready | B | 53 | youtube | [GTA 6 - Jason's Brooks Boatworks Gang Takedown & Drug Heist + Police C](https://www.youtube.com/watch?v=m31jkDiPAf0) | Chaos with Mike | 59 |  |
+| 15 | ready | B | 52 | youtube | [GTA 6 - Frontier Adventure Golf Park Massacre + Police Chase Escape](https://www.youtube.com/watch?v=2Zw1XaaqfLA) | Chaos with Mike | 161 |  |
 
 Only rights=allowlisted candidates should be sent to the local cutter. Rights=check or hold require creator permission before publishing.
 
